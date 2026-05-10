@@ -1,0 +1,13 @@
+C:\Users\pcadmin\source\Projects\Bank_Machine_Form_App_\bin\Debug\Bank_Machine_Form_App_.exe
+C:\Users\pcadmin\source\Projects\Bank_Machine_Form_App_\bin\Debug\Bank_Machine_Form_App_.exe.config
+C:\Users\pcadmin\source\Projects\Bank_Machine_Form_App_\obj\Debug\Bank_Machine_Form_App_.csproj.AssemblyReference.cache
+C:\Users\pcadmin\source\Projects\Bank_Machine_Form_App_\obj\Debug\Bank_Machine_Form_App_.Form1.resources
+C:\Users\pcadmin\source\Projects\Bank_Machine_Form_App_\obj\Debug\Bank_Machine_Form_App_.login_page.resources
+C:\Users\pcadmin\source\Projects\Bank_Machine_Form_App_\obj\Debug\Bank_Machine_Form_App_.Properties.Resources.resources
+C:\Users\pcadmin\source\Projects\Bank_Machine_Form_App_\obj\Debug\Bank_Machine_Form_App_.csproj.GenerateResource.cache
+C:\Users\pcadmin\source\Projects\Bank_Machine_Form_App_\obj\Debug\Bank_Machine_Form_App_.csproj.CoreCompileInputs.cache
+C:\Users\pcadmin\source\Projects\Bank_Machine_Form_App_\obj\Debug\Bank_Machine_Form_App_.exe
+C:\Users\pcadmin\source\Projects\Bank_Machine_Form_App_\obj\Debug\Bank_Machine_Form_App_.pdb
+C:\Users\pcadmin\source\Projects\Bank_Machine_Form_App_\bin\Debug\Bank_Machine_Form_App_.pdb
+C:\Users\pcadmin\source\Projects\Bank_Machine_Form_App_\obj\Debug\Bank_Machine_Form_App_.withdraw_money.resources
+C:\Users\pcadmin\source\Projects\Bank_Machine_Form_App_\obj\Debug\Bank_Machine_Form_App_.deposit_money.resources
